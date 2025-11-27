@@ -1,0 +1,14 @@
+fastapi[all]
+uvicorn
+pandas
+numpy
+scikit-learn
+xgboost
+lightgbm
+torch
+torchvision
+biopython
+scikit-bio
+shap
+lime
+captum
